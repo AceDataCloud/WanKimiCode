@@ -1,0 +1,12 @@
+{
+  "version": "2",
+  "plugins": [
+    {
+      "id": "wan-by-ace",
+      "displayName": "Wan by Ace Data Cloud",
+      "version": "0.1.0",
+      "description": "Generate Wan videos with text, frames, or references and retrieve the original task.",
+      "source": "https://github.com/AceDataCloud/WanKimiCode/tree/feat/native-wan-plugin-20261130"
+    }
+  ]
+}
